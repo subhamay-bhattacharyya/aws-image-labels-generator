@@ -1,0 +1,2 @@
+# boto3 is provided by the Lambda layer; do not add it here.
+matplotlib==3.11.2

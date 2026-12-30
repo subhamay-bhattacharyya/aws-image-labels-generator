@@ -3,21 +3,21 @@ description: CI Build Workflow for Image Labels Generator Stack run by {{ github
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-      - feature/**
-      - bug/**
-    paths:
-      - 'cloudformation/**'
-      - 'lambda/image-labels-processor/**'
-      - .github/workflows/ci.yaml
-  pull_request:
-    branches: [main]
-    paths:
-      - 'cloudformation/**'
-      - 'lambda/image-labels-processor/**'
-      - .github/workflows/ci.yaml
+  # push:
+  #   branches:
+  #     - main
+  #     - feature/**
+  #     - bug/**
+  #   paths:
+  #     - 'cloudformation/**'
+  #     - 'lambda/image-labels-processor/**'
+  #     - .github/workflows/ci.yaml
+  # pull_request:
+  #   branches: [main]
+  #   paths:
+  #     - 'cloudformation/**'
+  #     - 'lambda/image-labels-processor/**'
+  #     - .github/workflows/ci.yaml
 
 permissions:
   actions: write
@@ -76,7 +76,7 @@ jobs:
     if: github.ref == 'refs/heads/main'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
 
